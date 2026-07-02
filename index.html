@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ola Caking | Cheesecakes, Tartufo & More</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html"><img src="image/cake-decorating.jpg" class="logo" alt="Ola Caking"></a>
+            </div>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Special Events</a></li>
+                <li><a href="muskoka.html">Made in Muskoka</a></li>
+                <li><a href="location.html">Location & Hours</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <button class="nav-button">Book Now</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-home" style="background-image: url('image/cake-decorating.jpg');">
+            <h1>Welcome to Ola Caking</h1>
+            <p>Experience the finest cheesecakes, artisanal tartufo, and delightful confections crafted with love in Muskoka.</p>
+        </section>
+
+        
+        <div style="max-width: 900px; margin: 50px auto; text-align:center;">
+            <h2>Welcome to Ola Caking</h2>
+            <p style="font-size: 1.15rem; line-height: 1.8;">
+                At Ola Caking, we are passionate about crafting the finest desserts that celebrate the essence of Muskoka. 
+                Our journey began with a deep love for cheesecakes and has blossomed into a delightful array of artisanal tartufo, 
+                seasonal confections, and handcrafted gelato.<br><br>
+                
+                Our commitment to quality and creativity shines through in every bite, making us a beloved destination for dessert lovers. 
+                Whether you're indulging in our signature cheesecakes or exploring our seasonal offerings, we invite you to experience the magic of Muskoka in every dessert.<br><br>
+                
+                We source the finest local ingredients and blend traditional recipes with innovative techniques to create unforgettable sweet experiences. 
+                From classic favorites to bold new flavors, each creation tells a story of craftsmanship and passion.<br><br>
+                
+                Join us on this sweet journey and discover the flavors that define our community. Thank you for being part of our story. 
+                We look forward to sharing our passion for desserts with you and creating unforgettable moments together.
+            </p>
+        </div>
+        <h2 style="text-align:center; margin: 50px 0 30px;">Our Signature Packages</h2>
+        <div class="packages">
+            <div class="package">
+                <img src="image/best-birthday-cake-toronto-the-rolling-pin.png" alt="Sweet Sugar Cake">
+                <div class="package-tile">Sweet Sugar</div>
+            </div>
+            <div class="package">
+                <img src="image/ttt-main-feb22-1024x576.jpg" alt="Butter Cake">
+                <div class="package-tile">Butter Cake</div>
+            </div>
+            <div class="package">
+                <img src="image/th.jpeg" alt="Chocolate Cake">
+                <div class="package-tile">Chocolate Cake</div>
+            </div>
+        </div>
+
+        <div class="section-container">
+            <h2 style="text-align:center;">Why Book With Us?</h2>
+            <hr style="margin: 20px auto; width: 100px;">
+            <div class="features">
+                <div class="feature-box">
+                    <h3>Book Direct</h3>
+                    <p>Enjoy the best rates and personalized service when you book directly with us.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>Exclusive Offers</h3>
+                    <p>Receive special promotions and early access to seasonal desserts.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>Personalized Service</h3>
+                    <p>Our team is dedicated to making every dessert experience memorable.</p>
+                </div>
+            </div>
+        </div>
+        
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:olabankole456@gmail.com " style="color:#ff7f50;">olabankole456@gmail.com </a></p>
+                <p>Phone: <a href="tel:+1 3474301001" style="color:#ff7f50;">+1 (347) 430-1001</a></p>
+                <p>Address: 2020 Sheppard Ave W, North York, ON M3N 1A3</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul style="list-style:none; color:#ccc;">
+                    <li><a href="index.html" style="color:#ccc;">Home</a></li>
+                    <li><a href="about.html" style="color:#ccc;">About</a></li>
+                    <li><a href="events.html" style="color:#ccc;">Special Events</a></li>
+                    <li><a href="muskoka.html" style="color:#ccc;">Made in Muskoka</a></li>
+                    <li><a href="location.html" style="color:#ccc;">Location & Hours</a></li>
+                    <li><a href="contact.html" style="color:#ccc;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Ola Caking — Cheesecakes, Tartufo & More. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

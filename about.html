@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Ola Caking, our journey, philosophy, and commitment to crafting exceptional desserts in Muskoka.">
+    <title>About Us - Ola Caking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html"><img src="image/cake-decorating.jpg" class="logo" alt="Ola Caking Logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="events.html">Special Events</a></li>
+                <li><a href="muskoka.html">Made in Muskoka</a></li>
+                <li><a href="location.html">Location & Hours</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <button class="nav-button">Book Now</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-home" style="background-image: url('image/maxresdefault copy.jpg');">
+            <h1>About Ola Caking</h1>
+            <p>Our Story, Philosophy & Commitment</p>
+        </section>
+
+        <div style="max-width: 900px; margin: 50px auto; text-align: center;">
+            <h2>Our Journey</h2>
+            <p style="font-size: 1.1rem; line-height: 1.8;">
+                Founded in the heart of Muskoka, Ola Caking began with a deep passion for crafting exceptional cheesecakes. 
+                Today, we have grown into a beloved gelateria & confettiere, renowned for our artisanal tartufo, signature cheesecakes, 
+                and seasonal confections made with the finest local ingredients.
+            </p>
+        </div>
+
+        <div class="features" style="margin: 60px 0;">
+            <div class="feature-box">
+                <h3>Our Story</h3>
+                <p>We blend time-honored traditions with creative innovation to create desserts that capture the spirit of Muskoka.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Our Philosophy</h3>
+                <p>Quality is at the core of everything we do. We use only the finest ingredients and take pride in every creation.</p>
+            </div>
+            <div class="feature-box">
+                <h3>Our Commitment</h3>
+                <p>To deliver unforgettable dessert experiences with warmth, excellence, and attention to every detail.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:olabankole456@gmail.com " style="color:#ff7f50;">olabankole456@gmail.com </a></p>
+                <p>Phone: <a href="tel:+1 3474301001" style="color:#ff7f50;">+1 (347) 430-1001</a></p>
+                <p>Address: 2020 Sheppard Ave W, North York, ON M3N 1A3</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul style="list-style:none; color:#ccc;">
+                    <li><a href="index.html" style="color:#ccc;">Home</a></li>
+                    <li><a href="about.html" style="color:#ccc;">About</a></li>
+                    <li><a href="events.html" style="color:#ccc;">Special Events</a></li>
+                    <li><a href="muskoka.html" style="color:#ccc;">Made in Muskoka</a></li>
+                    <li><a href="location.html" style="color:#ccc;">Location & Hours</a></li>
+                    <li><a href="contact.html" style="color:#ccc;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Ola Caking — Cheesecakes, Tartufo & More. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

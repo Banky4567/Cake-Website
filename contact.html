@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Ola Caking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html"><img src="image/cake-decorating.jpg" class="logo" alt="Ola Caking"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html">Special Events</a></li>
+                <li><a href="muskoka.html">Made in Muskoka</a></li>
+                <li><a href="location.html">Location & Hours</a></li>
+                <li><a href="contact.html" class="active">Contact Us</a></li>
+            </ul>
+            <button class="nav-button">Book Now</button>
+        </nav>
+    </header>
+
+    <main style="margin-top: 40px; padding-bottom: 80px;">
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <h1>Get In Touch</h1>
+            <p style="font-size: 1.2rem; margin: 20px 0 40px; color: black;">
+                We'd love to hear from you! Please fill out the form below for inquiries, orders, or event bookings.
+            </p>
+        </div>
+
+        <div style="max-width: 720px; margin: 0 auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.3);">
+            <form action="return-from.php" method="post">
+                
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Full Name *</label>
+                    <input type="text" name="name" required style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Email Address *</label>
+                    <input type="email" name="email" required style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Phone Number</label>
+                    <input type="tel" name="phone" style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                </div>
+
+                <!-- New Fields Requested -->
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Preferred Contact Method</label>
+                    <select name="contact_method" style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                        <option value="">Select Method</option>
+                        <option value="Email">Email</option>
+                        <option value="Phone">Phone Call</option>
+                        <option value="WhatsApp">WhatsApp</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Number of order</label>
+                    <input type="number" name="guests" min="1" placeholder="e.g. 20" 
+                           style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 20px;">
+                    <div>
+                        <label style="display:block; margin-bottom: 8px; font-weight: 600;">Check-in / Event Date</label>
+                        <input type="date" name="checkin" 
+                               style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                    </div>
+                    <div>
+                        <label style="display:block; margin-bottom: 8px; font-weight: 600;">Check-out / End Date</label>
+                        <input type="date" name="checkout" 
+                               style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 25px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Subject *</label>
+                    <select name="subject" required style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px;">
+                        <option value="">Select Subject</option>
+                        <option value="Cheesecake Order">Cheesecake Order</option>
+                        <option value="Tartufo & Gelato">Tartufo & Gelato</option>
+                        <option value="Custom Cake">Custom Cake Order</option>
+                        <option value="Event Catering">Event Catering</option>
+                        <option value="General Inquiry">General Inquiry</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 30px;">
+                    <label style="display:block; margin-bottom: 8px; font-weight: 600;">Message / Special Requests *</label>
+                    <textarea name="message" rows="6" required 
+                              style="width:100%; padding:14px; background:white; color:white; border:1px solid #555; border-radius:8px; resize:vertical;"></textarea>
+                </div>
+
+                <button type="submit" 
+                        style="width:100%; padding:16px; background:#ff7f50; color:white; border:none; border-radius:8px; font-size:1.2rem; font-weight:bold; cursor:pointer;">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:olabankole456@gmail.com " style="color:#ff7f50;">olabankole456@gmail.com </a></p>
+                <p>Phone: <a href="tel:+1 3474301001" style="color:#ff7f50;">+1 (347) 430-1001</a></p>
+                <p>Address: 2020 Sheppard Ave W, North York, ON M3N 1A3</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul style="list-style:none; color:#ccc;">
+                    <li><a href="index.html" style="color:#ccc;">Home</a></li>
+                    <li><a href="about.html" style="color:#ccc;">About</a></li>
+                    <li><a href="events.html" style="color:#ccc;">Special Events</a></li>
+                    <li><a href="muskoka.html" style="color:#ccc;">Made in Muskoka</a></li>
+                    <li><a href="location.html" style="color:#ccc;">Location & Hours</a></li>
+                    <li><a href="contact.html" style="color:#ccc;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Ola Caking — Cheesecakes, Tartufo & More. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Events - Ola Caking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="index.html"><img src="image/cake-decorating.jpg" class="logo" alt="Ola Caking Logo"></a>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="events.html" class="active">Special Events</a></li>
+                <li><a href="muskoka.html">Made in Muskoka</a></li>
+                <li><a href="location.html">Location & Hours</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <button class="nav-button">Book Now</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-home" style="background-image: url('image/Vanilla-Cake-Ingredients-labeled.jpg');">
+            <h1>Special Events</h1>
+            <p>Celebrate with Ola Caking</p>
+        </section>
+
+        <div style="max-width: 900px; margin: 50px auto; text-align:center;">
+            <h2>Join Our Sweet Celebrations</h2>
+            <p style="font-size:1.1rem; line-height:1.8;">
+                From intimate dessert workshops to large-scale catering for weddings, corporate events, and festivals — 
+                we make every occasion unforgettable with our signature cheesecakes and artisanal creations.
+            </p>
+            <p><strong>Upcoming Events & Private Bookings Available</strong></p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: <a href="mailto:olabankole456@gmail.com " style="color:#ff7f50;">olabankole456@gmail.com </a></p>
+                <p>Phone: <a href="tel:+1 3474301001" style="color:#ff7f50;">+1 (347) 430-1001</a></p>
+                <p>Address: 2020 Sheppard Ave W, North York, ON M3N 1A3</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul style="list-style:none; color:#ccc;">
+                    <li><a href="index.html" style="color:#ccc;">Home</a></li>
+                    <li><a href="about.html" style="color:#ccc;">About</a></li>
+                    <li><a href="events.html" style="color:#ccc;">Special Events</a></li>
+                    <li><a href="muskoka.html" style="color:#ccc;">Made in Muskoka</a></li>
+                    <li><a href="location.html" style="color:#ccc;">Location & Hours</a></li>
+                    <li><a href="contact.html" style="color:#ccc;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Ola Caking — Cheesecakes, Tartufo & More. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
